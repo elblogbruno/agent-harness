@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.harness/
+.playwright-mcp/
+.pnpm-store/
+.programmable-proof/
+.env
+.env.*
+/*.log
+/.programmable-unity-results.xml
+/programmable-unity-*.xml
