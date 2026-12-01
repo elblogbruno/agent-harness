@@ -2,6 +2,8 @@
 
 Orquestador local de Claude Code, OpenAI Codex CLI y Antigravity CLI (AGY). Requiere Git y Node.js 22.18 o posterior. Las CLI se detectan en PATH y usan las sesiones ya iniciadas.
 
+![Panel de Agent Harness con las cuotas de suscripción, la actividad de los agentes y el historial de ejecuciones](docs/agent-harness.png)
+
 ```sh
 npm install
 npm run dev
